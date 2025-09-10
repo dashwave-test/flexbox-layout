@@ -58,6 +58,7 @@ limitations under the License.
             <enum name="space_between" value="3" />
             <enum name="space_around" value="4" />
             <enum name="stretch" value="5" />
+            <enum name="space_evenly" value="6" />
         </attr>
 
         <attr name="dividerDrawable" format="reference" />

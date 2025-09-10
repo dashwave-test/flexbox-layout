@@ -23,7 +23,8 @@ import androidx.annotation.IntDef;
 
 /** This attribute controls the alignment of the flex lines in the flex container. */
 @IntDef({AlignContent.FLEX_START, AlignContent.FLEX_END, AlignContent.CENTER,
-        AlignContent.SPACE_BETWEEN, AlignContent.SPACE_AROUND, AlignContent.STRETCH})
+        AlignContent.SPACE_BETWEEN, AlignContent.SPACE_AROUND, AlignContent.STRETCH,
+        AlignContent.SPACE_EVENLY})
 @Retention(RetentionPolicy.SOURCE)
 public @interface AlignContent {
 
@@ -53,4 +54,14 @@ public @interface AlignContent {
      * Flex lines are stretched to fill the remaining space along the cross axis.
      */
     int STRETCH = 5;
+
+    /**
+     * Flex lines are evenly distributed in the flex container. The difference between
+     * {@link #SPACE_AROUND} is that all the spaces between lines should be the same as the
+     * space before the first line and after the last line.
+     * See
+     * <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/align-content">the document on MDN</a>
+     * for more details.
+     */
+    int SPACE_EVENLY = 6;
 }
